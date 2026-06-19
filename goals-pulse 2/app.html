@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Goals Pulse</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body class="page">
+  <header class="top">
+    <span class="top__pulse" id="pulse"></span>
+    <span class="top__brand">Goals Pulse</span>
+    <span class="top__sub">impact produits</span>
+    <span class="top__spacer"></span>
+    <span class="meta-fresh" id="foot-fresh">Prêt</span>
+    <span class="src hidden" id="foot-src"></span>
+    <button class="iconbtn" id="btn-config" title="Objectifs suivis">☰</button>
+    <button class="iconbtn" id="btn-refresh" title="Actualiser">↻</button>
+  </header>
+
+  <div class="config hidden" id="config">
+    <div class="wrap">
+      <label for="keys">Un objectif par ligne (clé ou URL Atlassian)</label>
+      <textarea id="keys" spellcheck="false" placeholder="ETF1-414"></textarea>
+      <div class="config__row">
+        <button class="btn btn--primary" id="btn-save">Enregistrer</button>
+        <button class="btn" id="btn-cancel">Annuler</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div id="content"></div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="core.js"></script>
+  <script src="ui.js"></script>
+  <script src="render.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
